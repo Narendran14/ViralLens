@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Build outputs
+.next/
+dist/
+build/
+coverage/
+
+# Uploaded files
+uploads/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Operating system
+.DS_Store
+Thumbs.db

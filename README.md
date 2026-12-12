@@ -179,8 +179,51 @@ The application includes the following security measures:
 - Upload size is limited to 10 MB.
 - Failed document processing triggers cleanup of associated database records and uploaded files.
 
-## Installation and Setup
 
+### Automatic Startup Using VS Code
+
+ViralLens includes VS Code task automation to start the backend and frontend automatically when the project folder is opened.
+
+**First-time setup:**
+
+1. Install [Node.js](https://nodejs.org/).
+2. Clone the ViralLens repository.
+3. Install backend dependencies:
+
+   ```bash
+   cd server
+   npm install
+   ```
+
+4. Install frontend dependencies:
+
+   ```bash
+   cd client
+   npm install
+   ```
+
+5. Create the `server/.env` file using `server/.env.example` as a reference.
+6. Add your Gemini API key and JWT secret to the environment file.
+7. Open the project root folder in Visual Studio Code.
+8. Allow automatic tasks when VS Code requests permission.
+
+**Starting the application:**
+
+Once configured, VS Code automatically starts:
+
+- Backend: `http://localhost:5000`
+- Frontend: `http://localhost:3000`
+
+The startup tasks are configured in `.vscode/tasks.json`.
+
+**Manual startup:**
+
+If automatic tasks are disabled, press `Ctrl + Shift + P`, select `Tasks: Run Task`, and run `ViralLens Backend` and `ViralLens Frontend` separately.
+
+**Note:** Each device needs its own dependencies and environment configuration. The `.env` file is not committed to GitHub because it contains secrets.
+
+                               or
+## Installation and Setup
 ### Prerequisites
 
 - Node.js and npm.
